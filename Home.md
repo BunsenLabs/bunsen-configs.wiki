@@ -7,3 +7,5 @@ Maintainer provisionally set to John Crawley in DEBIAN/control. This can be chan
 
 ### Is this changelog required? ###
 Maybe instead of making a note here you should write meaningful commit messages?
+### Is a wiki the right place for discussions? #
+Above notes in "changelog" seemed inappropriate for a commit message.
